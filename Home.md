@@ -17,14 +17,18 @@ Bij de test worden de volgende bevindingen gedaan:
 
 Best practices:
 > [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+<img width="538" alt="Schermafbeelding 2022-10-24 om 10 34 44" src="https://user-images.githubusercontent.com/112861144/197483653-af192e30-0c99-47dc-b7b7-263f3b194f47.png">
 
 Contrast:
 > Background and foreground colors do not have a sufficient contrast ratio.
+<img width="209" alt="Schermafbeelding 2022-10-24 om 10 35 27" src="https://user-images.githubusercontent.com/112861144/197483841-61dd80d3-adcb-44a5-9180-cb6222b5784f.png">
+<img width="194" alt="Schermafbeelding 2022-10-24 om 10 35 37" src="https://user-images.githubusercontent.com/112861144/197483847-dc01faa8-7027-4751-938f-c4833bfed08a.png">
 
 Names and labels:
 > Links do not have a discernible name
+<img width="496" alt="Schermafbeelding 2022-10-24 om 10 37 28" src="https://user-images.githubusercontent.com/112861144/197484272-6247c94e-146a-4aa6-b930-227530e95bf9.png">
+<img width="486" alt="Schermafbeelding 2022-10-24 om 10 37 38" src="https://user-images.githubusercontent.com/112861144/197484275-a34a34e1-b4bc-4044-9d36-84df9cd449c3.png">
 
 Navigation:
 > Heading elements are not in a sequentially-descending order
-
-> 
+<img width="537" alt="Schermafbeelding 2022-10-24 om 10 38 20" src="https://user-images.githubusercontent.com/112861144/197484423-60c6f1ca-b5c8-4e40-8960-ea384fc2afb0.png">
