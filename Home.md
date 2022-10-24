@@ -1,5 +1,6 @@
 Ik heb de website van het Mediacollege Amsterdam getest.
 
+# Lighthouse test :flashlight::house:
 Ik heb eerst de Lighthouse test gedaan. Hierbij heb ik eerst de Devtools geopend. Daarna heb ik op Lighthouse geklikt (bovenin). Daarna heb ik de volgende instellingen gebruikt:
 <img width="1438" alt="Schermafbeelding 2022-10-24 om 09 56 12" src="https://user-images.githubusercontent.com/112861144/197476544-684655b3-ff77-406a-a020-937dc5269328.png">
 
@@ -41,3 +42,22 @@ _Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina
 De website mag de user-scalable="no" in het <meta name="viewport"> -element niet gebruiken omdat het tekstschalen en zoomen uitschakelt, wat essentieel is voor gebruikers met een slecht gezichtsvermogen. Dit is op te lossen door de parameter user-scalable="no" uit het content-attribuut van het element <meta name="viewport"> te verwijderen. Zo maak je zoomen mogelijk. Dit zorgt ervoor dat de variabele voor de maximale schaal niet kleiner is dan 2. Het contrast tussen de voor-en achtergrond is te laag. De kleuren moeten dus worden aangepast om meer contrast te krijgen. De links hebben geen goede naam die de link omschrijft. Links moeten een tekst of beschrijving bevatten in het alt-label attribuut. Dit moet vanwege toegankelijkheidsredenen (vereist voor screenreaders). Er moet dus een alt-label komen met een duidelijke beschrijving van waar de link naartoe verwijst.
 
 Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina verwarrender gemaakt voor gebruikers. Koppen moeten in een geldige logische volgorde staan, wat betekent dat h1 tot en met h6 element-tags in een opeenvolgend aflopende volgorde moeten staan. Hierdoor kun je makkelijker navigeren. Om dit probleem op te lossen moeten de headings dus op een geldige logische volgorde staan. 
+
+# Handmatige test :raised_hand:
+## Make your site keyboard accessible-
+* Keyboard access fundamentals
+* Use semantic HTML for easy keyboard wins
+* Control focus with tabindex
+* Style focus
+
+## Understand semantics and basic screen reader support
+* Semantics and screen readers
+* Headings and landmarks
+* Labels and text alternatives
+* Media accessibility
+
+## Create a design and CSS that supports users with different needs
+* Accessible tap targets
+* Color and contrast accessibility
+* Accessible responsive design
+* Content reordering
