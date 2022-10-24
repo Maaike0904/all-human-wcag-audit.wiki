@@ -1,8 +1,3 @@
-* Welke website heb je getest? Beschrijf de website en upload een screenshot.
-* Toon een screenshot van het Lighthouse Accessibility test resultaat.
-* Schrijf een een samenvatting van de test bevindingen.
-
-
 Ik heb de website van het Mediacollege Amsterdam getest.
 
 Ik heb eerst de Lighthouse test gedaan. Hierbij heb ik eerst de Devtools geopend. Daarna heb ik op Lighthouse geklikt (bovenin). Daarna heb ik de volgende instellingen gebruikt:
