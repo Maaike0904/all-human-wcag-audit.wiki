@@ -19,16 +19,25 @@ Best practices:
 > [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
 <img width="538" alt="Schermafbeelding 2022-10-24 om 10 34 44" src="https://user-images.githubusercontent.com/112861144/197483653-af192e30-0c99-47dc-b7b7-263f3b194f47.png">
 
+Het document mag de user-scalable="no" in het <meta name="viewport"> -element niet gebruiken omdat het tekstschalen en zoomen uitschakelt, wat essentieel is voor gebruikers met een slecht gezichtsvermogen.
+Om dit op te lossen kun je de parameter user-scalable="no" uit het content-attribuut van het element <meta name="viewport"> verwijderen om zoomen mogelijk te maken. Dit zorgt ervoor dat de variabele voor de maximale schaal niet kleiner is dan 2.
+
 Contrast:
 > Background and foreground colors do not have a sufficient contrast ratio.
 <img width="209" alt="Schermafbeelding 2022-10-24 om 10 35 27" src="https://user-images.githubusercontent.com/112861144/197483841-61dd80d3-adcb-44a5-9180-cb6222b5784f.png">
 <img width="194" alt="Schermafbeelding 2022-10-24 om 10 35 37" src="https://user-images.githubusercontent.com/112861144/197483847-dc01faa8-7027-4751-938f-c4833bfed08a.png">
+
+Deze issue betekend dat het contrast tussen de voor-en achtergrond te laag is. Je moet dus de kleuren aanpassen en voor meer contrast zorgen.
 
 Names and labels:
 > Links do not have a discernible name
 <img width="496" alt="Schermafbeelding 2022-10-24 om 10 37 28" src="https://user-images.githubusercontent.com/112861144/197484272-6247c94e-146a-4aa6-b930-227530e95bf9.png">
 <img width="486" alt="Schermafbeelding 2022-10-24 om 10 37 38" src="https://user-images.githubusercontent.com/112861144/197484275-a34a34e1-b4bc-4044-9d36-84df9cd449c3.png">
 
+De links hebben geen goede naam die de link omschrijft. Om toegankelijkheidsredenen (vereist voor screenreaders) moeten links een tekst bevatten of een beschrijving hebben in het alt-label attribuut.
+
 Navigation:
 > Heading elements are not in a sequentially-descending order
 <img width="537" alt="Schermafbeelding 2022-10-24 om 10 38 20" src="https://user-images.githubusercontent.com/112861144/197484423-60c6f1ca-b5c8-4e40-8960-ea384fc2afb0.png">
+
+Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina verwarrender gemaakt voor gebruikers. Koppen moeten in een geldige logische volgorde staan, wat betekent dat h1 tot en met h6 element-tags in een opeenvolgend aflopende volgorde moeten staan. Hierdoor kun je makkelijker navigeren. Om dit probleem op te lossen moeten de headings dus op een geldige logische volgorde staan. 
