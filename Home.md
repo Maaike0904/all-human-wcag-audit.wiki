@@ -85,13 +85,13 @@ Nadat ik het menu door ben geklikt met mijn tab, zie ik links onderin dat hij do
 
 Nadat hij door alle submenu's is gegaan komt hij wel zichtbaar bij de eerst volgende link waar je op kunt klikken. Het scherm verspringt dan ook naar het punt waar jij je bevind.
 <img width="608" alt="Schermafbeelding 2022-10-26 om 13 44 01" src="https://user-images.githubusercontent.com/112861144/198017715-3c1da46e-94b6-490d-a48b-d11a895f7c68.png">
-Ook gaat hij daarna netjes door in de footer en de up-button.
+<br>Ook gaat hij daarna netjes door in de footer en de up-button.
 Naast de werking is er ook een duidelijke rand zichtbaar die duidelijk maakt waar je je bevind op de website.
 
 ## Screenreader test 🔉
 De screenreader leest alles op de pagina wel als chronologische volgorde. Echter zijn sommige dingen niet helemaal juist.
 
-Ik ben een aantal ❌_**problemen**_❌ tegengekomen:
+Ik ben een aantal ❌**problemen**❌ tegengekomen:
 
 Ongelabelde afbeelding - De screenreader geeft aan dat dit een ongelabelde afbeelding is. Waarsschijnlijk is dit, omdat het niet veel toegevoegde waarde heeft, maar het schept onduidelijkheid als je het plaatje niet kunt zien.
 <br><img width="821" alt="Schermafbeelding 2022-10-26 om 14 00 48" src="https://user-images.githubusercontent.com/112861144/198023644-2317d0d0-677a-4759-bcdc-41e3a60a6a19.png">
@@ -117,13 +117,19 @@ Ook kwam ik deze verdwaalde rechthoek tegen. Ik vraag me af waarom dit hier is g
 Als je in de footer komt, staan er icoontjes naar hun social media. Ook hier geeft hij alleen het woordje "link" aan en weet je dus niet waar hij naartoe linkt. 
 <br><img width="1171" alt="Schermafbeelding 2022-10-26 om 14 33 32" src="https://user-images.githubusercontent.com/112861144/198027149-27fd32eb-54a0-456b-8433-a1228cba74f7.png">
 
-Maar er zijn ook een paar ✨_**positieve**_✨ punten:
+Maar er zijn ook een paar ✨**positieve**✨ punten:
 In het menu zijn er ook links naar de verschillende pagina's. Hier staat wel bij naar welke pagina je kan. Dit is erg duidelijk
 <br><img width="244" alt="Schermafbeelding 2022-10-26 om 13 59 13" src="https://user-images.githubusercontent.com/112861144/198028991-7b5662bf-dc26-478c-9139-60251072dc01.png">
 
 Ook hier is het _wel_ duidelijk waar de link naartoe gaat.
 <br><img width="716" alt="Schermafbeelding 2022-10-26 om 14 12 24" src="https://user-images.githubusercontent.com/112861144/198029356-f5d78a90-7e76-4735-a550-607cb043aa96.png">
 
+
+## Interactive elements test 🏇🏼 
+
+
+
+## Headings and landmarks test 🗣️ 
 
 
 
