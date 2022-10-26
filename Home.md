@@ -88,7 +88,7 @@ Nadat hij door alle submenu's is gegaan komt hij wel zichtbaar bij de eerst volg
 <br>Ook gaat hij daarna netjes door in de footer en de up-button.
 Naast de werking is er ook een duidelijke rand zichtbaar die duidelijk maakt waar je je bevind op de website.
 
-## Screenreader test 🔉
+# Screenreader test 🔉
 De screenreader leest alles op de pagina wel als chronologische volgorde. Echter zijn sommige dingen niet helemaal juist.
 
 Ik ben een aantal ❌**problemen**❌ tegengekomen:
@@ -125,11 +125,11 @@ Ook hier is het _wel_ duidelijk waar de link naartoe gaat.
 <br><img width="716" alt="Schermafbeelding 2022-10-26 om 14 12 24" src="https://user-images.githubusercontent.com/112861144/198029356-f5d78a90-7e76-4735-a550-607cb043aa96.png">
 
 
-## Interactive elements test 🏇🏼 
+# Interactive elements test 🏇🏼 
 
 
 
-## Headings and landmarks test 🗣️ 
+# Headings and landmarks test 🗣️ 
 
 
 
