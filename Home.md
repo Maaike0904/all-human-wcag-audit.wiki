@@ -76,5 +76,16 @@ Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina 
 ### Color contrast
 ### Mobile and touch
 
+## Keyboard test :musical_keyboard:
+Wat mij opvalt is dat je goed door het menu kan gaan met ja tab.  
+<img width="375" alt="Schermafbeelding 2022-10-26 om 13 38 42" src="https://user-images.githubusercontent.com/112861144/198016891-dd106b14-a5b1-4bde-af4d-e2216c16ae30.png">
+
+Nadat ik het menu door ben geklikt met mijn tab, zie ik links onderin dat hij door de submenu's heen tabt. Dit is alleen niet in beeld, dus visueel niet zichtbaar.
+<img width="321" alt="Schermafbeelding 2022-10-26 om 13 40 40" src="https://user-images.githubusercontent.com/112861144/198017270-5105d9a7-16f9-495b-9dee-fc75cbd7d4ea.png">
+
+Nadat hij door alle submenu's is gegaan komt hij wel zichtbaar bij de eerst volgende link waar je op kunt klikken. 
+<img width="608" alt="Schermafbeelding 2022-10-26 om 13 44 01" src="https://user-images.githubusercontent.com/112861144/198017715-3c1da46e-94b6-490d-a48b-d11a895f7c68.png">
+Ook gaat hij daarna netjes door in de footer en de up-button.
+
 
 
