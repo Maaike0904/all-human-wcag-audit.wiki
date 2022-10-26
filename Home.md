@@ -44,6 +44,7 @@ De website mag de user-scalable="no" in het <meta name="viewport"> -element niet
 Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina verwarrender gemaakt voor gebruikers. Koppen moeten in een geldige logische volgorde staan, wat betekent dat h1 tot en met h6 element-tags in een opeenvolgend aflopende volgorde moeten staan. Hierdoor kun je makkelijker navigeren. Om dit probleem op te lossen moeten de headings dus op een geldige logische volgorde staan. 
 
 # Handmatige test :raised_hand:
+_**Lighthouse documentation:**_
 ## Make your site keyboard accessible-
 * Keyboard access fundamentals
 * Use semantic HTML for easy keyboard wins
@@ -61,3 +62,19 @@ Op de manier hoe de headings nu zijn neergezet wordt navigeren op een webpagina 
 * Color and contrast accessibility
 * Accessible responsive design
 * Content reordering
+
+_**A11y documentation:**_
+## Content
+## Global code
+## Keyboard
+## Images
+## Headings
+## Lists
+## Controls
+## Tables
+## Appearance
+## Color contrast
+## Mobile and touch
+
+
+
