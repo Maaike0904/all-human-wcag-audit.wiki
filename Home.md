@@ -126,6 +126,40 @@ Ook hier is het _wel_ duidelijk waar de link naartoe gaat.
 
 
 # Interactive elements test 🏇🏼 
+<img width="785" alt="Schermafbeelding 2022-10-28 om 10 49 48" src="https://user-images.githubusercontent.com/112861144/198546910-1ede724c-5430-4b72-9ee9-875f2d5fcc63.png">
+<br> In het menu heb je hover elementen. De woorden worden roze als je eroverheen gaat met je muis.Verder maakt alleen de muis duidelijk dat je erop kunt klikken. Die veranderd namelijk van een pijltje naar een handje.
+
+<img width="420" alt="Schermafbeelding 2022-10-28 om 10 49 57" src="https://user-images.githubusercontent.com/112861144/198547313-c544ac7a-0cc9-4c18-a5fb-66eafe827f76.png">
+<br> Ook bij deze afbeelding staat er een tekst die roze word als je eroverheen hovert. Dit maakt ook duidelijk dat je erop kunt klikken.
+
+<img width="365" alt="Schermafbeelding 2022-10-28 om 10 50 03" src="https://user-images.githubusercontent.com/112861144/198547517-50af2bce-c33e-4628-b7f2-caaad46d64f3.png"> <img width="371" alt="Schermafbeelding 2022-10-28 om 10 50 17" src="https://user-images.githubusercontent.com/112861144/198547521-0fd9af5a-1e14-40df-9327-9a1c3a2c5532.png">
+
+Bij dit soort blokjes tekst met een pijltje rechtsonderin verandert het pijltje met het blokje waar het in staat van kleur. Dit geeft ook aan dat je erop kunt klikken. Het is goed dat je dit effect ook krijgt als je op bijvoorbeeld de tekst gaat staan met je muis. Het hele witte vlak is dus klikbaar en niet alleen dat kleine vakje met het pijltje erin.
+
+
+<img width="387" alt="Schermafbeelding 2022-10-28 om 10 50 25" src="https://user-images.githubusercontent.com/112861144/198547904-dff3aa17-76fe-49f5-8b9f-5af319a390a0.png"> <img width="397" alt="Schermafbeelding 2022-10-28 om 10 50 30" src="https://user-images.githubusercontent.com/112861144/198547911-1e3fac02-ffab-432e-8d35-76b2fe97b98c.png">
+<br>Bij de videos die zo zijn vormgegeven met een play-button erin, krijg je ook een andere kleur als je eroverheen gaat met je muis. Nu is het kleurverschil van het vierkantje waar het play-icoon in staat wel heel minimaal, maar doordat de witte tekst ook van kleur verandert maakt dat het wel wat meer duidelijk dat je erop kunt klikken.
+
+<img width="246" alt="Schermafbeelding 2022-10-28 om 10 50 48" src="https://user-images.githubusercontent.com/112861144/198548309-4cbbf6af-0f2f-496b-a7ca-ca1a1157822a.png">
+<br> In de footer staan ook icoontjes die roze worden als je eroverheen gaat met je muis. Het is dus wel duidelijk zo dat je erop kunt klikken. Je ziet dit effect alleen pas als je eroverheen gaat. Als je er niet overheen zou gaan zou je alleen kunnen denken dat het klikbaar is omdat het een icoon is. Misschien ook omdat het wat meer transparant is, maar het is niet super duidelijk.
+
+<img width="189" alt="Schermafbeelding 2022-10-28 om 10 51 52" src="https://user-images.githubusercontent.com/112861144/198549004-0ee96551-9474-4c70-85ca-678b28bce3e0.png"> <img width="184" alt="Schermafbeelding 2022-10-28 om 10 51 57" src="https://user-images.githubusercontent.com/112861144/198549005-90c3bf0b-15c2-44e0-9fb6-4f02c041d029.png">
+<br> De andere buttons veranderen wel goed van kleur als je met je muis eroverheen gaat. Ook met voldoende contrast.
+
+<img width="235" alt="Schermafbeelding 2022-10-28 om 10 52 14" src="https://user-images.githubusercontent.com/112861144/198549169-e02bcbed-bcfe-4ae9-bc52-e0616bd0488d.png">
+<br> De linkjes in de tekst maken duidelijk door middel van een roze kleur en een lijntje onder de tekst dat je erop kunt klikken. Hiervoor hoef je dus niet eerst met je muis eroverheen om te weten dat je erop kunt klikken. 
+
+<img width="347" alt="Schermafbeelding 2022-10-28 om 10 52 21" src="https://user-images.githubusercontent.com/112861144/198549434-6c291250-efbd-4832-ad71-82b199446e82.png">
+De kleur veranderd goed, en er is een duidelijk kleurcontrast bij het hoveren. Het is alleen duidelijk dat je erop kunt klikken doordat je ziet dat het een icoon is en er een call to action woordje bij staat. Verder is het niet super goed zichtbaar.
+
+Dingen die ❌niet❌ goed werken:
+<img width="340" alt="Schermafbeelding 2022-10-28 om 10 51 04" src="https://user-images.githubusercontent.com/112861144/198548785-1fa8f56c-4b9c-4632-9392-f25dd8af4e9a.png">
+<br> In deze filter sectie verandert er niks als je eroverheen gaat met je muis. Alleen de vorm van je muis veranderd van een pijl naar een handje. Wat mij betreft te weinig verschil.
+
+<img width="525" alt="Schermafbeelding 2022-10-28 om 10 53 00" src="https://user-images.githubusercontent.com/112861144/198549751-19e6ec8b-61e9-4ab6-9719-03ec5a16f3d5.png">
+Het is wel heel goed dat ze de tekst roze hebben gemaakt om duidelijk te maken dat je erop kunt klikken, maar waarom hier geen lijntje eronder? Dit is inconsistent.
+
+
 
 
 
