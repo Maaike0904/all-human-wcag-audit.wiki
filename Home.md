@@ -152,15 +152,11 @@ Ook hier is het _wel_ duidelijk waar de link naartoe gaat.
 <br>De kleur veranderd goed, en er is een duidelijk kleurcontrast bij het hoveren. Het is alleen duidelijk dat je erop kunt klikken doordat je ziet dat het een icoon is en er een call to action woordje bij staat. Verder is het niet super goed zichtbaar.
 
 Dingen die ❌niet❌ goed werken:
-<img width="340" alt="Schermafbeelding 2022-10-28 om 10 51 04" src="https://user-images.githubusercontent.com/112861144/198548785-1fa8f56c-4b9c-4632-9392-f25dd8af4e9a.png">
+<br><img width="340" alt="Schermafbeelding 2022-10-28 om 10 51 04" src="https://user-images.githubusercontent.com/112861144/198548785-1fa8f56c-4b9c-4632-9392-f25dd8af4e9a.png">
 <br> In deze filter sectie verandert er niks als je eroverheen gaat met je muis. Alleen de vorm van je muis veranderd van een pijl naar een handje. Wat mij betreft te weinig verschil.
 
 <img width="525" alt="Schermafbeelding 2022-10-28 om 10 53 00" src="https://user-images.githubusercontent.com/112861144/198549751-19e6ec8b-61e9-4ab6-9719-03ec5a16f3d5.png">
 <br>Het is wel heel goed dat ze de tekst roze hebben gemaakt om duidelijk te maken dat je erop kunt klikken, maar waarom hier geen lijntje eronder? Dit is inconsistent.
-
-
-
-
 
 # Headings and landmarks test 🗣️ 
 
