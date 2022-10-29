@@ -159,8 +159,14 @@ _**<br>Dingen die ❌niet❌ goed werken:**_
 <br>Het is wel heel goed dat ze de tekst roze hebben gemaakt om duidelijk te maken dat je erop kunt klikken, maar waarom hier geen lijntje eronder? Dit is inconsistent.
 
 # Headings and landmarks test 🗣️ 
+Hoofdmenu wordt niet gezien als hoofdmenu, maar gewoon als menu.
 
+<img width="634" alt="Schermafbeelding 2022-10-29 om 12 29 37" src="https://user-images.githubusercontent.com/112861144/198826735-80119ae3-1e6c-418e-a188-6577a4c440e4.png">
+<br> Dit is een H1. goed voorgelezen door de screenreader
 
+<img width="1440" alt="Schermafbeelding 2022-10-29 om 12 30 13" src="https://user-images.githubusercontent.com/112861144/198826866-bfa36e4f-7b94-4152-a842-58204d124ca5.png"> <img width="1200" alt="Schermafbeelding 2022-10-29 om 12 35 47" src="https://user-images.githubusercontent.com/112861144/198826870-0365076a-affb-417f-883a-522e96bda3b4.png">
+<img width="605" alt="Schermafbeelding 2022-10-29 om 12 30 25" src="https://user-images.githubusercontent.com/112861144/198826868-9e94353a-4981-4390-ae63-4737d30b08e1.png"> <img width="1206" alt="Schermafbeelding 2022-10-29 om 12 32 33" src="https://user-images.githubusercontent.com/112861144/198826869-9933cd2d-a3c3-45ae-926f-7fbf79db3a21.png">
+<br> eigenlijk zijn alle andere headings een H3
 
 
 
